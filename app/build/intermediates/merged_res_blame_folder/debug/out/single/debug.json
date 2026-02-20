@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "com.example.todoapp-merged_res-4:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.todoapp-main-6:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/layout_activity_task_detail.xml.flat",
+        "source": "com.example.todoapp-main-6:/layout/activity_task_detail.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/drawable_ic_add.xml.flat",
+        "source": "com.example.todoapp-main-6:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.todoapp-main-6:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.todoapp-main-6:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/drawable_ic_delete.xml.flat",
+        "source": "com.example.todoapp-main-6:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.todoapp-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/menu_menu_task_detail.xml.flat",
+        "source": "com.example.todoapp-main-6:/menu/menu_task_detail.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.todoapp-main-6:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/menu_menu_main.xml.flat",
+        "source": "com.example.todoapp-main-6:/menu/menu_main.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.todoapp-main-6:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.todoapp-main-6:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/layout_dialog_add_tag.xml.flat",
+        "source": "com.example.todoapp-main-6:/layout/dialog_add_tag.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.todoapp-main-6:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.todoapp-main-6:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.example.todoapp-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.todoapp-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/drawable_ic_settings.xml.flat",
+        "source": "com.example.todoapp-main-6:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/drawable_ic_filter.xml.flat",
+        "source": "com.example.todoapp-main-6:/drawable/ic_filter.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/drawable_ic_tag.xml.flat",
+        "source": "com.example.todoapp-main-6:/drawable/ic_tag.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.todoapp-main-6:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/layout_activity_settings.xml.flat",
+        "source": "com.example.todoapp-main-6:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/layout_item_task.xml.flat",
+        "source": "com.example.todoapp-main-6:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.todoapp-main-6:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/drawable_ic_sort.xml.flat",
+        "source": "com.example.todoapp-main-6:/drawable/ic_sort.xml"
+    },
+    {
+        "merged": "com.example.todoapp-merged_res-4:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.todoapp-main-6:/mipmap-mdpi/ic_launcher_round.png"
+    }
+]

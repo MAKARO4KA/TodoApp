@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.todoapp-mergeDebugResources-3:/layout/dialog_add_tag.xml",
+        "source": "com.example.todoapp-main-6:/layout/dialog_add_tag.xml"
+    },
+    {
+        "merged": "com.example.todoapp-mergeDebugResources-3:/layout/activity_task_detail.xml",
+        "source": "com.example.todoapp-main-6:/layout/activity_task_detail.xml"
+    },
+    {
+        "merged": "com.example.todoapp-mergeDebugResources-3:/layout/item_task.xml",
+        "source": "com.example.todoapp-main-6:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.example.todoapp-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.example.todoapp-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.todoapp-mergeDebugResources-3:/layout/activity_settings.xml",
+        "source": "com.example.todoapp-main-6:/layout/activity_settings.xml"
+    }
+]

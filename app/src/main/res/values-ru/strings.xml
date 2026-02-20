@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TagTask</string>
+
+    <!-- Главный экран -->
+    <string name="add_task">Новая задача</string>
+    <string name="no_tasks">Задач пока нет</string>
+    <string name="add_first_task">Нажмите + чтобы добавить первую задачу</string>
+    <string name="filter">Фильтр</string>
+    <string name="filter_active">Фильтр (%d)</string>
+    <string name="clear_all">Сбросить</string>
+
+    <!-- Детали задачи -->
+    <string name="new_task">Новая задача</string>
+    <string name="edit_task">Редактировать</string>
+    <string name="task_title_hint">Описание задачи</string>
+    <string name="mark_completed">Отметить выполненной</string>
+    <string name="tags_section">ТЕГИ</string>
+    <string name="no_tags_selected">Теги не выбраны</string>
+    <string name="select_tags">Выбрать теги</string>
+    <string name="save">Сохранить</string>
+    <string name="error_empty_title">Введите название задачи</string>
+
+    <!-- Удаление -->
+    <string name="task_deleted">Задача удалена</string>
+    <string name="undo">Отмена</string>
+    <string name="delete_task">Удалить задачу</string>
+    <string name="delete_task_confirm">Вы уверены, что хотите удалить эту задачу?</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+
+    <!-- Диалог фильтра -->
+    <string name="filter_by_tags">Фильтр по тегам</string>
+    <string name="apply">Применить</string>
+
+    <!-- Сортировка -->
+    <string name="sort_by">Сортировка</string>
+    <string name="sort_date_desc">По дате (новые первые)</string>
+    <string name="sort_date_asc">По дате (старые первые)</string>
+    <string name="sort_alpha_asc">По алфавиту (А → Я)</string>
+    <string name="sort_alpha_desc">По алфавиту (Я → А)</string>
+    <string name="sort_importance">По важности</string>
+    <string name="sort_urgency">По срочности</string>
+
+    <!-- Настройки -->
+    <string name="settings">Настройки</string>
+    <string name="language_section">ЯЗЫК</string>
+    <string name="lang_system">Системный</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_english">English (Английский)</string>
+    <string name="custom_tags_section">ПОЛЬЗОВАТЕЛЬСКИЕ ТЕГИ</string>
+    <string name="no_custom_tags">Нет пользовательских тегов</string>
+    <string name="add_custom_tag">Добавить тег</string>
+    <string name="tag_name_hint">Название тега</string>
+    <string name="tag_group_hint">Группа</string>
+    <string name="tag_color_hint">Цвет (Оттенок)</string>
+    <string name="add">Добавить</string>
+    <string name="delete_tag">Удалить тег</string>
+    <string name="delete_tag_confirm">Удалить тег \"%s\"?</string>
+
+    <!-- Меню -->
+    <string name="action_sort">Сортировка</string>
+    <string name="action_settings">Настройки</string>
+    <string name="action_delete">Удалить</string>
+</resources>
